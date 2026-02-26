@@ -24,7 +24,7 @@ extend:
       - require:
         - file: nginx_config
         {{ file_requisites(server_states) }}
-      - listen:
+      - watch:
         - file: nginx_config
         {{ file_requisites(server_states) }}
 {% endif %}
